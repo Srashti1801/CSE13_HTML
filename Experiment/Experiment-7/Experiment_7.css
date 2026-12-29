@@ -1,0 +1,39 @@
+body {
+    font-family: "Times New Roman", serif;
+}
+.container {
+    border: 2px solid black;
+    margin: 30px;
+    padding: 6px;
+    height: 145px;
+}
+header {
+    background-color: lightgray;
+    text-align: center;
+    padding: 15px;
+}
+header span {
+    color: red;
+}
+nav {
+    margin-top: 10px;
+}
+nav a {
+    display: inline-block;
+    background-color: lightblue;
+    color: purple;
+    text-decoration: none;
+    padding: 8px 5px;
+    margin-right: 5px;
+}
+.menu {
+    margin-top: 7px;
+}
+.menu a {
+    display: inline-block;
+    background-color: lightgreen;
+    color: purple;
+    text-decoration: none;
+    padding: 8px 5px;
+    margin-right: 5px;
+}
